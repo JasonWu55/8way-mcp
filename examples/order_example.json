@@ -1,0 +1,24 @@
+{
+  "posid": "0321",
+  "pickup_type": 1,
+  "pickup_date": "2026/12/29",
+  "pickup_time": "20:00",
+  "customer": {
+    "name": "王小明",
+    "phone": "0912345678"
+  },
+  "items": [
+    {
+      "prod_id": "PS00000002",
+      "amount": 10,
+      "options": {}
+    },
+    {
+      "prod_id": "PS04000001",
+      "amount": 1,
+      "options": {}
+    }
+  ],
+  "soy": 1,
+  "spice": 2
+}
